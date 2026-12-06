@@ -6,8 +6,8 @@ const PRODUCTS = [
     image: "https://lh3.googleusercontent.com/pw/AP1GczOaE41s6IvdV8rpWs8sj3_9lcNHxNHlm11iYLuYS7CCuy-0li47TzO-VjdQQdJZK2_AOxGNVUFG7z0qTp-nOTCp9xgN9XDHJCLVf2lE3vd7PlXnmog=w1200" },
   { name: "Neon LED Art – Design 02", desc: "A creative neon LED decoration designed to light up your favourite space.",
     image: "https://lh3.googleusercontent.com/pw/AP1GczMvkQSkHjtuEyq7yY8DvS00GAXHIfvqPgoO34Xjdyean1z76tz-nWK5B3pWFBVx6l103uMIB03IjmCnq3_W2nEjimOmKymIVJDVxEfI0h8hR7S8vJ8=w1200" },
-  { name: "Neon LED Art – Design 03", desc: "Premium neon LED art with a warm, vibrant glow. Photo coming soon.",
-    image: "" } // add the third photo's public URL here
+  { name: "Neon LED Art – Design 03", desc: "Premium neon LED art with a warm, vibrant glow.",
+    image: "https://lh3.googleusercontent.com/pw/AP1GczP2rUeSXgzdN7V_ywW95go6GdVAP47A3MCfC2D7gFSmLrTKrQU0HGBSCRwwN9rySPoxM8pyFQQ0tYeNXs89HdNrFd7pTXs5pjr_ob2dPOZ0hWPQD-A=w2048" } // add the third photo's public URL here
 ];
 
 const $ = s => document.querySelector(s);
